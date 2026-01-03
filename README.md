@@ -153,8 +153,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Name](https://linkedin.com/in/yourname)
+- GitHub: [@TejasKrishnaAS](https://github.com/Tejas-007-11/)
+- LinkedIn: [Tejas Krishna A S](https://www.linkedin.com/in/tejas-krishna-a-s-6b2970256/)
 
 ## 🙏 Acknowledgments
 
